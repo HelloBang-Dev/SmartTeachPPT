@@ -1,0 +1,11 @@
+{
+  "id": "ink.kina.stp.stppt",
+  "name": "SmartTeachPPT",
+  "version": "1.0.0",
+  "author": "HelloBang-Dev",
+  "description": "SmartTeachPPT（STPPT）：把 PowerPoint、WPS 演示、Word、Excel 等 Office 软件的放映 / 全屏界面接管成 STP 批注——放映一格透明批注层盖在幻灯片上，鼠标和触屏落到批注层，Office 自带的画笔就不会再画；笔、荧光笔、面积擦、撤销、清屏、白板黑板、激光笔、聚光灯、幕布、截图、翻页都在同一条工具栏上。用法和 Inkeys 一样：进放映自动接管，退出放映自动收起。",
+  "entry": "SmartTeachPPT.dll",
+  "type": "SmartTeachPPT.StpptPlugin",
+  "builtin": false,
+  "apiVersion": "1.5"
+}
